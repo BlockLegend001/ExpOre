@@ -1,0 +1,5 @@
+// 26.3	-999999999-01-01T00:00:00	ExpOre/Block Loot Tables
+4a2198a0191a5d1681f47230b81ed6c5b40a5273 data/expore/loot_table/blocks/deepslate_exp_ore.json
+4ad8d67886afca1284844d118b458b528a1dc28a data/expore/loot_table/blocks/end_exp_ore.json
+56f4982714cba01539c1cd06e38d37a0fdf17044 data/expore/loot_table/blocks/exp_ore.json
+f2d879d1f196f75fdcceebf13ada82dc7c04ebab data/expore/loot_table/blocks/nether_exp_ore.json
