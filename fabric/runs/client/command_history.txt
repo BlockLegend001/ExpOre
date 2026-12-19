@@ -1,0 +1,7 @@
+/gamemode survival
+/gamemode spectator
+/effect give Player771 minecraft:night_vision infinite 99
+/effect give Player246 minecraft:night_vision infinite 99
+/gamemode spectator
+/execute at Player246 in minecraft:the_end run tp 0 100 0
+/execute at Player246 in minecraft:the_nether run tp 0 100 0

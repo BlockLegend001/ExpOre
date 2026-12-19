@@ -1,0 +1,44 @@
+[18dic2026 19:22:00.693] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 443ms
+[18dic2026 19:22:00.728] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 13.0.0 (CLIENT in DEV)
+[18dic2026 19:22:00.728] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: D:\Programmazione\Mod\Exp Ore\MULTILOADER\26.4\neoforge\runs\data
+[18dic2026 19:22:00.878] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 107) in 82ms
+[18dic2026 19:22:00.879] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[18dic2026 19:22:00.881] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/13.0.0/ffb56e6a27fdaef76c8e70b3f1a679bd0eece2a4/earlydisplay-13.0.0.jar
+[18dic2026 19:22:00.883] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/13.0.0/172f9e53ad657b575a09c6b67fb97f86ee01347b/loader-13.0.0.jar
+[18dic2026 19:22:00.893] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Not loading early display in headless mode.
+[18dic2026 19:22:01.015] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[18dic2026 19:22:01.269] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator/CORE]: Got mod coordinates expore%%D:\Programmazione\Mod\Exp Ore\MULTILOADER\26.4\neoforge\build\classes\java\main;expore%%D:\Programmazione\Mod\Exp Ore\MULTILOADER\26.4\neoforge\build\resources\main from env
+[18dic2026 19:22:01.681] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[18dic2026 19:22:01.687] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		ExpOre 26.4-0.1 (expore)
+		Minecraft 26.4 (minecraft)
+		NeoForge 26.4.0.21-beta (neoforge)
+[18dic2026 19:22:02.472] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/cef8519a91129d0c21fa03bb9378f0e8ca810e5/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=FML Env=CLIENT
+[18dic2026 19:22:02.606] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[18dic2026 19:22:02.620] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > net.neoforged.neoforge-coremods-26.4.0.21-beta.jar
+[18dic2026 19:22:03.103] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+ - expore (composite(folder(D:/Programmazione/Mod/Exp Ore/MULTILOADER/26.4/neoforge/build/classes/java/main), folder(D:/Programmazione/Mod/Exp Ore/MULTILOADER/26.4/neoforge/build/resources/main)))
+ - minecraft (composite(filtered(jar(D:/Programmazione/Mod/Exp Ore/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar)), filtered(jar(D:/Programmazione/Mod/Exp Ore/MULTILOADER/26.4/neoforge/build/moddev/artifacts/minecraft-patched-26.4.0.21-beta.jar))))
+ - mixinextras.neoforge (jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar > mixinextras-neoforge-0.5.5.jar))
+ - neoforge (composite(filtered(jar(C:/Users/rosar/.gradle/caches/modules-2/files-2.1/net.neoforged/neoforge/26.4.0.21-beta/5722fb0e099351671ae7e4f7a1c4414ad69a3e1/neoforge-26.4.0.21-beta-universal.jar))))
+ - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
+[18dic2026 19:22:03.143] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 61ms
+[18dic2026 19:22:04.189] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[18dic2026 19:22:18.025] [main/INFO] [net.neoforged.neoforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [expore]
+[18dic2026 19:22:18.577] [modloading-worker-0/INFO] [ExpOre/]: ExpOre Loaded!
+[18dic2026 19:22:18.600] [modloading-worker-1/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 26.4.0.21-beta, for MC 26.4
+[18dic2026 19:22:20.021] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: expore-global/Registries for World (expore[1]): [expore]
+[18dic2026 19:22:22.424] [main/INFO] [net.minecraft.data.DataGenerator/]: expore-global/Registries for World (expore[1]): [expore] finished after 2401 ms
+[18dic2026 19:22:22.425] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: expore-global/Registries for Reloadable (expore[1]): [expore]
+[18dic2026 19:22:22.614] [main/INFO] [net.minecraft.data.DataGenerator/]: expore-global/Registries for Reloadable (expore[1]): [expore] finished after 188 ms
+[18dic2026 19:22:22.614] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: expore-global/Tags for minecraft:block
+[18dic2026 19:22:22.628] [main/INFO] [net.minecraft.data.DataGenerator/]: expore-global/Tags for minecraft:block finished after 12 ms
+[18dic2026 19:22:22.628] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: expore-global/Model Definitions
+[18dic2026 19:22:22.740] [main/INFO] [net.minecraft.data.DataGenerator/]: expore-global/Model Definitions finished after 111 ms
+[18dic2026 19:22:22.740] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 2719 ms
+[18dic2026 19:22:22.767] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 28, old count: 0, new count: 28, removed stale: 0, written: 28
+[18dic2026 19:22:22.768] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Closing FML Loader 58bbd953
+[18dic2026 19:22:22.769] [main/INFO] [net.neoforged.fml.ModLoader/]: Clearing ModLoader

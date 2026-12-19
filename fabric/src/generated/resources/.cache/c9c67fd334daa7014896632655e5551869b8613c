@@ -1,0 +1,7 @@
+// 26.4	-999999999-01-01T00:00:00	ExpOre/expore
+6e719046d3b854332004140033bcbe692bf7e69a data/expore/worldgen/feature/end_exp_ore.json
+1ca35442b6936719780d013fccc1f052275b33e5 data/expore/worldgen/feature/exp_ore.json
+e55737a9f101ebf01cfe4acd81bc78bd2faea10c data/expore/worldgen/feature/nether_exp_ore.json
+086309b167fe2cf8dce3d32c99925c84401ffec6 data/expore/worldgen/placed_feature/end_exp_ore_placed.json
+ea7291380bea40bb1ff96a62e2b445beecbeb234 data/expore/worldgen/placed_feature/exp_ore_placed.json
+5d0324012ef0ad72ea7d9fad3b4d558b1c4b0ad1 data/expore/worldgen/placed_feature/nether_exp_ore_placed.json

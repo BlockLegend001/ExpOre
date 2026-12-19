@@ -1,0 +1,22 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 6000,
+      "minecraft:walk_one_cm": 108,
+      "minecraft:total_world_time": 6219,
+      "minecraft:fly_one_cm": 273685,
+      "minecraft:walk_under_water_one_cm": 3626,
+      "minecraft:walk_on_water_one_cm": 320,
+      "minecraft:sneak_time": 592,
+      "minecraft:play_time": 6000,
+      "minecraft:time_since_death": 6000
+    },
+    "minecraft:used": {
+      "minecraft:diamond_pickaxe": 1
+    },
+    "minecraft:mined": {
+      "expore:end_exp_ore": 1
+    }
+  },
+  "DataVersion": 5136
+}

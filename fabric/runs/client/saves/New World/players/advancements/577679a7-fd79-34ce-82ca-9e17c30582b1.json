@@ -1,0 +1,20 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:beach": "2026-12-18 19:35:53 +0100",
+      "minecraft:forest": "2026-12-18 19:36:09 +0100",
+      "minecraft:taiga": "2026-12-18 19:36:13 +0100",
+      "minecraft:sunflower_plains": "2026-12-18 19:35:43 +0100",
+      "minecraft:river": "2026-12-18 19:36:06 +0100",
+      "minecraft:plains": "2026-12-18 19:35:39 +0100"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-18 19:35:38 +0100"
+    },
+    "done": true
+  },
+  "DataVersion": 5136
+}
